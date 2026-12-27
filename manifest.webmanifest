@@ -1,0 +1,16 @@
+{
+  "name": "简报中心 · JINGWEAR",
+  "short_name": "简报中心",
+  "description": "每日 07:12 / 12:12 / 21:12 全球资讯与 A 股映射简报，含工业富联、亿纬锂能价位提醒",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06091C",
+  "theme_color": "#06091C",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
