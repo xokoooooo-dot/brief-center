@@ -1,25 +1,11 @@
 name: Fetch assets
+# 仅供手动归档使用；已停用 push 触发，避免把旧版页面覆盖回仓库
 on:
-  push:
-    branches: [ main ]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
-  fetch:
+  noop:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - name: download assets
-        run: |
-          curl -fsSL "https://aka.doubaocdn.com/s/IlzhhwW4Hq" -o index.html
-          curl -fsSL "https://aka.doubaocdn.com/s/O2HSNViAoO" -o briefs.json
-          ls -l index.html briefs.json
-      - name: commit
-        run: |
-          git config user.name "brief-bot"
-          git config user.email "brief-bot@users.noreply.github.com"
-          git add index.html briefs.json
-          if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "feat: 简报中心页面与归档数据"
-          git push
+      - run: echo "disabled"
